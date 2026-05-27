@@ -1,0 +1,9 @@
+﻿Metric,Section,Story,Grain,Dimension,Priority,Pre-bill Alignment
+"Count of Agreed Recommendations ",Impact,Conversion & Effectiveness,Recommendation,"CPT_HCPCS_code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case","High, Key Metric",
+Estimated Total Net Revenue,Impact,Value & Impact,Recommendation,"CPT_HCPCS_code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case","High, Key Metric",
+Estimated Total Net Revenue per Agree,Impact,Value & Impact,Recommendation,"CPT_HCPCS_code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case","High, Key Metric",
+Count of Client Reviewable Recommendations,Impact,Coverage & Throughput,Recommendation,"CPT_HCPCS_code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case",High,
+Count of Reviewed Recommendations (Exclude Duplicates For Agree Rate),Impact,Coverage & Throughput,Recommendation,"CPT_HCPCS_code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case",High,
+Agree Rate,Impact,Conversion & Effectiveness,Recommendation,"CPT_HCPCS_code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case",High,"Do we want to show this metric to clients? Trying to get away from this and use Estimated Total Net Revenue, but customers want this
+
+terminology: agree rate or accept rate?"

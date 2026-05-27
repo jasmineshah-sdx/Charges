@@ -1,0 +1,1022 @@
+STATUS,BODY,vader_compound,vader_category,textblob_polarity,textblob_subjectivity,USE_CASE,CLIENT
+ACCEPTED,"This a subsequent IP neurology visit for 07/02/25, after the initial neurology consult on 07/01/25. The ""header"" cannot be used as it is not always accurate as to the type of visit. The initial visit was completed by Lauren McCullough, ACNP of the same department/specialty as this provider, Thomas Stout, MD. This initial consult visit was billed as an initial IP visit, 99223, as this payer does not accept consult codes. The 07/02/2025 note states ""HPI: As per initial neurology consult,…"" indicating this was a subsequent visit. 
+Agree with High MDM for this subsequent visit - 99233.",0.2537,Positive,0.05090909090909091,0.13166666666666668,IP_EM,novant
+REJECTED,"This provider, Christopher Marshall, DO, is not a Novant Health provider. We would not bill for the services for this provider.",0.0,Neutral,0.0,0.0,IP_EM,novant
+REJECTED,"This provider, Christopher Marshall, DO, is not a Novant Health provider. We would not bill for the services for this provider.",0.0,Neutral,0.0,0.0,IP_EM,novant
+ACCEPTED,"Your Rationale states: These elements support billing an inpatient/observation consult at the moderate MDM level. However, the CPT recommended is Low MDM (99253). 
+The patient has BCBS NC Primary and Medicare secondary. These payers do not accept consult codes. Per BCBS/Medicare guidelines, bill initial IP/OBS codes. 
+Per review of the documentation, CPT 99222 is supported:
+Number and Complexity of Problems Addressed: Moderate
+	1 or more chronic illnesses with exacerbation, progression, or side effects of treatment
+Amount and/or Complexity of Data: Extensive
+	Review of the result(s) of each unique test - 4
+	Independent interpretation of a test performed by another physician/other qualified health care professional (not separately reported)
+Risk of Complications and/or Morbidity: Moderate
+	Other moderate risk testing or treatment
+This supports Moderate MDM - 99222",0.3457,Positive,0.06333333333333334,0.46888888888888897,IP_EM,novant
+REJECTED,"Per the documentation, Lauren Crawford, MD, was consulted about this patient on 06/30/2025, 17:40 EDT for discussion over the phone regarding management of the patient's care via a provider to provider discussion for 30 minutes which includes reviewing medical records, reviewing laboratory data, radiology, personal review of CNS images and other diagnostic tests as well as clinical documentation.
+This supports CPT 99448 (Interprofessional telephone/Internet/electronic health record assessment and management service provided by a consultative physician or other qualified health care professional, including a verbal and written report to the patient's treating/requesting physician or other qualified health care professional; 21-30 minutes of medical consultative discussion and review).",0.927,Positive,-0.021875000000000002,0.20312500000000003,IP_EM,novant
+ACCEPTED,Agree with recommendation. High MDM.,0.3612,Positive,0.16,0.54,IP_EM,novant
+REJECTED,"This provider, Christopher Marshall, DO, is not a Novant Health provider. We would not bill for the services for this provider.",0.0,Neutral,0.0,0.0,IP_EM,novant
+REJECTED,"This provider, Christopher Marshall, DO, is not a Novant Health provider. We would not bill for the services for this provider.",0.0,Neutral,0.0,0.0,IP_EM,novant
+REJECTED,"Per review of the account, the charge for this Date of Service and provider were posted on 08/06/2025. This patient has 3 Guarantor accounts; the charge is posted to their Acute Hospice Account (Guar ID: 8038071). CPT 99223 with modifier GW was posted. The patient has Medicare and does not accept consult codes. Per Medicare guidelines, bill initial IP/OBS code - 99223.",-0.2924,Negative,0.3,0.45,IP_EM,novant
+ACCEPTED,"The PRES (posterior reversible encephalopathy syndrome) noted in the Rationale was documented as Resolved. 
+Per review of the documentation, CPT 99232 is supported:
+Number and Complexity of Problems Addressed: Moderate
+   1 or more chronic illnesses with exacerbation, progression, or side effects of treatment
+Amount and/or Complexity of Data: Moderate
+   Review of the result(s) of each unique test - greater than 6
+   (No orders, no independent historian, no independent interpretation, no discussion with external physician/QHCP)
+Risk of Complications and/or Morbidity: High
+   Decision regarding hospitalization or escalation of hospital level care. 
+   (Medical necessity of continued hospitalization documented)
+This supports Moderate MDM - 99232",-0.2508,Negative,0.13954545454545453,0.45363636363636367,IP_EM,novant
+REJECTED,"Not billable, missing the physical exam",0.2235,Positive,-0.1,0.09642857142857142,ED_EM,duke
+ACCEPTED,agree with 99284,0.3612,Positive,0.0,0.0,ED_EM,duke
+REJECTED,Missing Attending Attestation - Not billable,-0.296,Negative,-0.2,0.05,ED_EM,duke
+ACCEPTED,Agree with findings,0.3612,Positive,0.0,0.0,OP_GI,ucla
+REJECTED,Documentation is incomplete and is not billable,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Non-community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Provider is ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"Provider is ED resident, this was billed previously with O'Brian",0.0,Neutral,-0.16666666666666666,0.16666666666666666,ED_EM,duke
+REJECTED,"Not billable, documentation is incomplete and missing the attestation",-0.296,Negative,-0.2,0.05,ED_EM,duke
+REJECTED,"Katherine Kiernan is the ED Resident, this was billed previously with Dr. Bordley",0.0,Neutral,-0.16666666666666666,0.16666666666666666,ED_EM,duke
+REJECTED,Provider is the ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,IPA only for Dr. Wanthal - No teaching attestation for Dr. Flanagan 3 queries sent/non billable. IPA not billable with the comprehensive note from Resident missing Attending attestation.,-0.34,Negative,-0.1,0.525,ED_EM,duke
+REJECTED,Removed from 3M Teaching Attestation Missing for Dr. Cecil/Dr. Greenwald w/3 queries sent. Non-billable charges.,-0.5106,Negative,-0.2,0.05,ED_EM,duke
+ACCEPTED,Non-community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Non-community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Account was marked as non-billable by coder,0.0,Neutral,0.1,0.6,ED_EM,duke
+REJECTED,The patient was transferred to a psych hospital and is not billable,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Non-community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Agree with Smarter DX recommendation of 43259,-0.0601,Negative,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation of 43259, but also 43239, 45385, 45380-XU is needed.",0.1901,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation of 43259,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation of 43259,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation of 43259, but CPT 43239 should be coded for the EGD with bx.",0.1901,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Disagree with recommendation 43259, EUS EGD with transmucosal bx is 43238",-0.3818,Negative,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation 43259, but pt also had EGD with  bx 43239",0.1901,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation of 43259, scope went into GE junction, stomach and duodenum.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation of 43259.  But CPT 43264, 43262 was coded by coder and is correct.",0.1901,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation of 43259,  scope went into GE junction, stomach and duodenum.But CPT 43239 is correct for EGD with bx.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with SmarterDx recommendation of 43259. But CPT 43450 should be coded for esophageal dilation.,0.1901,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDx recommendation of 43249 for the Gasroesophageal junction dilation.  But, CPT 43245 should be coded for gastroduodenal stricture dilation.",0.1901,Positive,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with recommendation of 43251.  EGD with PEG tube replacement was done, using a snare technique to remove granulated tissue at exit site, not a polyp/tumor.",-0.3818,Negative,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDx recommendation of 43259,  scope went into GE junction, stomach and duodenum.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Non-community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Patient had an Initial Provider Assessment only and the coder missed the charge and marked it as a nonbillable in 3M,-0.296,Negative,0.03333333333333333,0.5333333333333333,ED_EM,duke
+,Pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Patient was seen with Dr. Borawski and billed,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,"Agree with SmarterDX recommendation to remove 43259 and add 43242. EGD with EUS and FNA was documented for this encounter. The EUS exam included the esophagus, stomach and duodenum with adjacent structures.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation to remove 43259 and add 43242. EGD with EUS and FNA was documented for this encounter. The EUS exam included the esophagus, stomach and duodenum with adjacent structures.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation to remove 43259 and add 43242. EGD with EUS and FNA was documented for this encounter. The EUS exam included the esophagus, stomach and duodenum with adjacent structures.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation to remove 43259 and add 43242. EGD with EUS and FNA was documented for this encounter. The EUS exam included the esophagus, stomach and duodenum with adjacent structures.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX recommendation to remove 43238 and add 43242. OP report shows that EUS exam included the esophagus, stomach and duodenum which would be best represented by code 43242.",0.7717,Positive,1.0,0.3,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to remove 45388 and add 45385 based on both procedures were performed on the same lesion. We cannot code both codes for the same lesion so they only code that should be reported is the removal by snare polypectomy as the ablation is considered part of the removal process.,0.3612,Positive,0.0,0.4166666666666667,OP_GI,mcl
+REJECTED,"Disagree with SmarterDX recommendation to add 45385. The patient had a colonoscopy through his stoma, which would be coded with the 44394 as it is on the account. Did add 45338 for the sigmoidoscopy as the documentation shows that patient had examination of his rectal stump with polypectomy prior to the colonoscopy through the stoma.",-0.3818,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Provider is not a community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Agree with SmarterDX recommendation to add 45385 due to the addendum on the operative report that states a polyp was removed by snare polypectomy during the colonoscopy.,0.3612,Positive,-0.125,0.375,OP_GI,mcl
+REJECTED,"CPT code 45385 is already soft coded, but did not interface into SmarterDX.",0.0,Neutral,0.1,0.35,OP_GI,mcl
+REJECTED,"Disagree with SmarterDX recommendation to add 45378. Agree with SmarterDX that the coded 44388 is incorrect, but the scope was only able to reach the sigmoid colon and a stricture was noted at 20cm from the anal verge and scope could not advance any further. Added code 45330 for sigmoidoscopy.",0.0258,Neutral,0.16666666666666666,0.7083333333333334,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to add 43239 based on documentation of an EGD with biopsy being performed with the non endoscopic dilation.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to add 43239 based on operative report that an EGD with biopsy was performed.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with SmarterDX recommendation to remove 43235 and add 43239. There was no biopsy performed during the EGD, there was only a polypectomy performed during the colonoscopy. The EGD was diagnostic only.",-0.5859,Negative,0.0,1.0,OP_GI,mcl
+REJECTED,"CPT codes 43239 and 45385 are already soft coded, but did not interface into SmarterDX.",0.0,Neutral,0.1,0.35,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to  to remove 43235 and add 43239 based on documentation in the OP report of a biopsy being performed during the EGD.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Disagree with recommendation of 43255. Coder has coded 43270 as the treatment of the AVM was nonbleeding. If the AVM was bleeding, agree the CPT code should be 43255.",-0.0258,Neutral,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to add 43235 based on documentation of an EGD being performed with the non endoscopic dilation.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to remove 43450 and add 43248 based on the documentation of a Savary dilator over a guidewire during the EGD.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Provider is not a community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Provider is not a community provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"I disagree with adding 93458 for the coronary angiography with left heart catheterization. The patient just had a previous diagnostic angiography on 1/7/2026. The patient was admitted during this encounter for a planned PCI of the LAD. Per coding guidelines, “Do not code another diagnostic coronary angiogram if the patient has had a recent prior catheter-based angiogram, coronary CTA (CCTA), or CCTA”. there is no time frame given by CMS, although most payers agree that a repeat study may be appropriate if the last study was at least six months prior), unless the physician states a reason why it is medically necessary to perform a repeat complete diagnostic catheter-based coronary angiogram. To evaluate prior stents or other interventions is not a medical necessity unless so stated by the physician.",0.5542,Positive,0.03630952380952381,0.2613095238095238,OP_CCL,ucla
+,"This is the IPA note, the patient was seen with the ED provider Flanagan.",0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Processed with date of service 3/11,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Processed with date of service 3/12,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Account is in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,This account 28015489 was combined with 28023377 and the correct E/M level for both was charged. 99285 is the same recommendation.,-0.2023,Negative,0.0,0.125,HB_ED_EM,ucla
+,"This account was charged with E/M 99285, but it was converted to Z7502 for medi-cal.  This was coded correct.",-0.1027,Negative,0.0,0.0,HB_ED_EM,ucla
+,This E/M is from HAR 28230634 which was combined to this account.  The E/M levels are correct and this is a duplicate,0.0,Neutral,0.0,0.0,HB_ED_EM,ucla
+,This patient had 2 ED visits on 1/28/26. The 99283 is on a different account HAR 28196985 which was combined with this account. They are both billed correctly,0.0,Neutral,0.0,0.6,HB_ED_EM,ucla
+,This patient had 2 ED visits on 1/28/26. The 99283 is on a different account HAR 28196985 which was combined with this account. They are both billed correctly,0.0,Neutral,0.0,0.6,HB_ED_EM,ucla
+ACCEPTED,"This patient was missing Critical Care time.  I corrected this account.  However, it was also waiting on documentation for a query for CC time.",-0.0772,Negative,-0.1,0.42500000000000004,HB_ED_EM,ucla
+REJECTED,"This patient was brought in by police for a ""suspect exam"" before being incarcerated.  These charges are billed elsewhere. 
+99285 is on the account and was coded correctly, but the charge goes away due to the billing.",-0.2846,Negative,-0.125,0.375,HB_ED_EM,ucla
+,This account has been billed with E/M 99284.  Your suggestion is a duplicate since the E/M is already billed.,0.0,Neutral,0.0,0.0,HB_ED_EM,ucla
+REJECTED,We don't give points based on type of medications such as controlled substances.  Points are based on just meds PO if we are charging cpt for infusions.,-0.6523,Negative,0.0,0.5,HB_ED_EM,ucla
+REJECTED,This was charged as E/M 99284 due to the total points being 115. We can't get to a level 5 using the points template we use at UCLA.,-0.2023,Negative,-0.0625,0.5625,HB_ED_EM,ucla
+,This account already has E/M 99285 on the charges.,-0.2732,Negative,0.0,0.0,HB_ED_EM,ucla
+REJECTED,28140179 is a closed acct that was combined with a different visit. There should be no charge on this HAR.,-0.296,Negative,-0.05,0.35,HB_ED_EM,ucla
+,28135042  was combined with another account. The correct charges are 99285 as suggested.,-0.2732,Negative,0.0,0.0,HB_ED_EM,ucla
+ACCEPTED,"Notes state this was combined with another account.  However, there is no other accounts. I added E/M 99282 and rebilled.",-0.296,Negative,0.0625,0.375,HB_ED_EM,ucla
+ACCEPTED,This account was combined with the visit 28107826 IP admit.  99283 was not billed for this account 28098800 and should of been added.  The E/M level for 28107826 should be critical care 99291 and it is charged as 99285. I added 99283 and 99291 and rebilled,0.2263,Positive,0.0,0.8,HB_ED_EM,ucla
+REJECTED,"This was a CHEMO Series Account.  However, the patient was brought to the ED and the E/M was missing.  The correct E/M based on the points system should be 99283 and not 99284.  The points equal lab-25, CT scan- 15, POCT-5, Triage, Vitals, Discharge- 9.  These points totaled 54 which is a 99283.  We don't count EKG as anything.",-0.0258,Neutral,-0.1,0.15,HB_ED_EM,ucla
+REJECTED,"This was a CHEMO Series Account.  However, the patient was brought to the ED and the E/M was missing.  The correct E/M based on the points system should be 99283 and not 99284.  The points equal lab-25, CT scan- 15, POCT-5, Triage, Vitals, Discharge- 9.  These points totaled 54 which is a 99283.  We don't count EKG as anything.",-0.0258,Neutral,-0.1,0.15,HB_ED_EM,ucla
+REJECTED,This is an Observation account and the E/M should be 99285.  There are 2 accounts combined into one and they are both coded with the correct E/M charge. 99285 is for 28096727 and patient was admitted.  The other account is 28103232 and charged a 99284 which is correct.,-0.1027,Negative,-0.125,0.375,HB_ED_EM,ucla
+REJECTED,"This patient had 2 ed visits and 28083214 is on date 1/8/2026.  He was BIBA- 15 pts, iv-25 pts, labs- 25pts, CT scan- 15 pts ONLY get points for one CT no matter how many done. Triage-5pts, vital signs-5.  This only adds up to a 99284 per our ED points system.  We cannot get to E/M level 99285.  The patient was also seen on 1/6/26.  That was charged as 99285 which is correct. The notes you are showing here are a mixture of different visits. 28083214 which is OBS and 28096652.",0.0839,Positive,0.12,0.7,HB_ED_EM,ucla
+REJECTED,"Smarterdx suggesting E/M 99283.  This patient was charged correctly with E/M 99284 due to the points calculated.  Disposition - 80pts, meds-15, CT scan-15, triage-5, vitals-5, discharge-2.  This equals 122 pts which is a 99284.",-0.2023,Negative,-0.125,0.375,HB_ED_EM,ucla
+,"Smarterdx is recommending the same E/M that is already charged.  Account was charged with 99285 as what is suggested. This is also not an ED account, this is observation.",-0.3818,Negative,0.0,0.125,HB_ED_EM,ucla
+REJECTED,This was billed to Corporate for a patient in custody of Santa Monica police department. We don't charge the same for these.,0.0,Neutral,0.0,0.0625,HB_ED_EM,ucla
+REJECTED,"This account is charged correctly.  The points system we use charged disposition management, consult, iv start, lab, meds given, CT scan, social work, triage, discharge and vital signs.  This adds up to 176 pts which is 99284.  The procedure note states the nose abscess was manually expressed. There is no CPT code for that and we just use the consult points.  The patient was admitted the next day and this account was combined with 2 other accounts.  The charges are correct.",-0.5106,Negative,0.002083333333333333,0.21041666666666667,HB_ED_EM,ucla
+,"This is a duplicate recommendation.  This account is billed with E/M 99285 and that is the same recommendation by smarterdx.  Of note, our points do not take EKG into consideration.",0.0,Neutral,0.0,0.125,HB_ED_EM,ucla
+,You recommend 99285 but as you can see in the charges that is the same E/M level that was charged by the coder 99285. no change.,-0.7096,Negative,0.0,0.125,HB_ED_EM,ucla
+REJECTED,Patient was seen in the ED 28026915 and that account was merged with this account as the patient ended up in observation. The ED charge of 99285 is on the HAR 28039224 as they combined these accounts.,0.0,Neutral,0.0,0.0,HB_ED_EM,ucla
+REJECTED,"The 99282 is correct for this visit.  Per the points system the leg bag-15pts. triage-5pts, discharge instructions- 2pts and vitals-2pts.  This is a total of 24 points which is 99282 for the points system we use.  The CPT code 51702 for foley catheter can be added, but that will not effect the E/M level or MDM.  The patient also had a voiding residual measurment, but this was noted by the nurses and there is no order for this and not mentioned by the physician.",-0.4215,Negative,0.0,0.75,HB_ED_EM,ucla
+ACCEPTED,This patient was at hemodialysis and after the appt did not feel well.  They clinic brought him to ED.  The ED charge was missing.,-0.4614,Negative,-0.2,0.05,HB_ED_EM,ucla
+,This account was billed with 99291 the same as the recommendation.,0.0,Neutral,0.0,0.125,HB_ED_EM,ucla
+REJECTED,This patient was charged 99285 which was suggested. There are no changes to make.  Patient had 2 ED visits.  12/17 and 12/20 and both were 99285.,-0.4588,Negative,0.0,0.0,HB_ED_EM,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The right heart catheterization is bundled and included in the CPT 93505 (endomyocardial biopsy), and the coder only assigned a code for left heart catheterization with coronary angiography.",0.8555,Positive,0.09523809523809523,0.5119047619047619,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+ACCEPTED,"I agree, adding 2960 for the elective Cardioversion",0.3612,Positive,0.0,0.0,OP_CCL,ucla
+ACCEPTED,"I agree adding the right heart catheterization (93451) in addition to the endomyocardial biopsy, the catheterization was performed to help establish the cardiac amyloidosis, where a pre-operative Echo showed severe concentric LVH, preserved systolic function and grade II diastolic dysfunction.",0.6124,Positive,0.11785714285714285,0.26785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,I would recommend adding 93459 instead of 93460; this is for the left heart catheterization and coronary angiography. The right heart catheterization is already included with the assigned other codes (92997 & 92998). I also recommend adding 93567 for the supravalvular aortography,0.9246,Positive,0.05357142857142857,0.30357142857142855,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+ACCEPTED,"I agree revising 33213 to 33228, a more specific CPT code for the replacement of the existing dual pacemaker generator with a new one.",0.3612,Positive,0.21212121212121213,0.35984848484848486,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 43235, diagnostic EGD performed with balloon distension study.",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add code 45380, colonoscopy with biopsies performed.",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 43239, EGD with biopsies performed",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to revise CPT code 45378 to 45380, multiple biopsies taken.",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 45380-PT-XS,0.3612,Positive,0.0,0.0,OP_GI,ucla
+REJECTED,"Disagree with SmarterDX recommendation to revise CPT code 43239 to 43247. Patient presenting for EGD surveillance of gastric cancer post submucosal dissection.  Biopsies were taken, and incidental removal of suture from previous intervention was removed to promote healing",-0.6597,Negative,-0.16666666666666666,0.16666666666666666,OP_GI,ucla
+REJECTED,"Disagree with SmarterDX recommendation to revise CPT code 43239 to 43255. Patient had EGD with biopsies which caused iatrogenic blood loss. Control of bleeding that is a direct result of the procedure (e.g., bleeding from a biopsy or polypectomy site) is included in the primary procedure and is not separately reportable.",-0.5994,Negative,0.25,0.45,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 43273. Direct visualization of bile ducts using a cholangioscope (with biopsies) was performed.,0.3612,Positive,0.1,0.4,OP_GI,ucla
+ACCEPTED,"Agree with SmaterDX recommendation to add CPT code 45390, disagree with modifier. Patient has commercial insurance, modifier -33 is appropriate. It will also need modifier -59 per NCCI edit.",-0.0258,Neutral,0.25,0.25,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to revise CPT code 43255 to 43270. APC was used to ablate GAVE lesions, no active bleeding.",0.0624,Positive,0.06666666666666667,0.6,OP_GI,ucla
+REJECTED,"Disagree with SmarterDX recommendation to add CPT code 43249. Per internal guidance, UCLA reports 91040",-0.3818,Negative,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 43251. Code 43239 will now need modifier -XS,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX suggestion to revise CPT code 45378 to 45380 but disagree with suggested modifier. Patient has commercial insurance, modifier -33 is appropriate.",-0.3919,Negative,0.25,0.25,OP_GI,ucla
+REJECTED,"Agree with opportunity, disagree with SmarterDX recommendation. Patient had a colonoscopy. If coding submucosal injection was appropriate the code would be 45381, however, we would not pick this up when tattoo is performed at the site of EMR. CPT guidance explicitly states: “Do not report 45390 with 45381 when performed on the same lesion"". Opportunity is to add 45385 for snare polypectomy of rectum. This was mentioned in SmarterDX reconciler logic, but code was not suggested. Modifer -59 will also need to be added to code 45390.",0.4118,Positive,0.25,0.3125,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 43249, will also need modifier UB for Medi-Cal",0.3612,Positive,0.0,0.0,OP_GI,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"The RHC would not be separately reported. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.9081,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"I disagree with adding 93451.  The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017, Page: 10, Right heart catheterizations with heart biopsies",0.8689,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+REJECTED,"I disagree with the recommendation. The RHC measures hemodynamic pressure in the heart, and this would not be considered an additional step that would classify the RHC as separate and distinct from the procedure performed. This is based on   Coding Clinic for HCPCS - Second Quarter 2017 Page: 10, Right heart catheterizations with heart biopsies",0.8689,Positive,0.1952380952380952,0.2785714285714285,OP_CCL,ucla
+,03/19/2026 duplicate CPT 99497 billed as advanced care planning first 30 minutes,0.6369,Positive,0.325,0.4666666666666667,IP_EM,duke
+REJECTED,"This provider didn't have a note/workup in EPIC I had to search for this info and it was for the patient's intake contact Role:	Conferencing Provider
+Entered By:	Leah Thompson, RN
+Updated By:	Leah Thompson, RN, Leah Thompson, RN
+Returned page. Connected with OSH MD. 
+ 
+TC Conference Type: DUHS Transfer Center Conference 
+ 
+Referring Provider:  Parades, MD 
+ 
+DUHS Provider:  Rebecca Steinberg 
+            Service: CCU Fellow 
+
+ 
+
+03/19		
+		Patient Expected to Arrive at Destination This Day
+1004 		Request Began
+Leah Thompson, RN
+		Ownership Claimed by Leah Thompson, RN
+1005 		Request type set to Incoming Transfer by Leah Thompson, RN
+1008 		Call from OSH TC
+ 844-967-1462 
+
+C
+Referring staff was advised to fax patient demographic information to the DUHS Transfer Center secure RightFax line (919) 681-3950.",0.34,Positive,0.04,0.32,IP_EM,duke
+REJECTED,"Should be excluded, Medicare part B",-0.34,Negative,0.0,0.0,OP_GI,ucla
+REJECTED,"Disagree with SmarterDX recommendation to code 43239, scope advanced to small bowel. Recommendation to add 45380 would result in duplicate.",-0.1531,Negative,0.07500000000000001,0.5,OP_GI,ucla
+REJECTED,Adding charge would cause duplicate charge in Epic,0.0,Neutral,0.1,0.4,OP_GI,ucla
+REJECTED,"This would cause duplicate charges, charges already exist in Epic",-0.4939,Negative,0.1,0.4,OP_GI,ucla
+REJECTED,"This would cause duplicate charges, charges already exist in Epic",-0.4939,Negative,0.1,0.4,OP_GI,ucla
+REJECTED,"Disagree with SmarterDX recommendation to add CPT code 43255. Incidental hemostasis performed during another endoscopic surgical procedure is bundled and does not justify 43255. The codes are intended to be used when treatment is required to control bleeding that occurs spontaneously, or as a result of traumatic injury (noniatrogenic), and not as the result of another operative intervention.",-0.8442,Negative,0.6,0.9,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to revise CPT code 45380 to 45385,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 45380, however modifier should be -59 not -XS as patient has commercial insurance",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 43235, code for EGD must be captured.",0.3612,Positive,0.0,0.0,OP_GI,ucla
+REJECTED,"Disagree with SmarterDX recommendation to add CPT code 43255. Incidental hemostasis performed during another endoscopic surgical procedure is bundled and does not justify 43255. The codes are intended to be used when treatment is required to control bleeding that occurs spontaneously, or as a result of traumatic injury (noniatrogenic), and not as the result of another operative intervention.",-0.8442,Negative,0.6,0.9,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 43236, code will need modifier -59 per NCCI edit.",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 43273,0.3612,Positive,0.0,0.0,OP_GI,ucla
+REJECTED,Provider is not listed as a billing provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Provider is the ED Resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,03/18/2026 in charge review,0.0,Neutral,0.0,0.0,IP_EM,duke
+,03/17/2026 in charge review,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"I disagree with adding 43236; the procedure was not EGD but a colonoscopy. However, I recommend revising the assigned 45385 to 45390; the procedure was a colonoscopy with endoscopic mucosal resection, not a snare polypectomy.",0.3506,Positive,0.0,0.0,OP_GI,ucla
+,03/17/2026 in charge review,0.0,Neutral,0.0,0.0,IP_EM,duke
+,03/17/2026 pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"I would recommend adding CPT 43245 instead of 43249; the procedure performed was the empirical dilation of the pylorus, not the esophagus.",0.3612,Positive,0.1,0.1,OP_GI,ucla
+REJECTED,"I disagree with adding 43249 to already assigned CPT 91040, per the NCCI edit, "" 43249 is not allowed with 91040, even if an appropriate modifier is applied.",-0.3818,Negative,0.5,0.5,OP_GI,ucla
+REJECTED_BUT_POSTED,Pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Provider saw the patient as the ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Provider is not listed as a billing provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Provider saw the patient as the ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Account is in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Agree with SmarterDX recommendation to revise CPT code 43248 to 43249,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 45385, code will need modifier 33 for screening colonoscopy in patient with commercial insurance. Code 45380 will need modifier 59 in addition to 33 per NCCI edit",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 43270-XU. XU is appropriate as lesions were overlapping.,0.3612,Positive,0.5,0.5,OP_GI,ucla
+ACCEPTED,Agree with opportunity but CPT code should be 43235 because the FB removal is inherent,0.3919,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 43249,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add both CPT codes 43251 and 43239. I recommend adding modifier XS to code 43239 per NCCI edit.,0.6124,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to revise CPT code 43235 to 43244,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 45381,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with Smarted DX recommendation to add CPT code 43270, will also need modifier UA for Medi-Cal/MAC anesthesia",-0.368,Negative,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree with SmarterDX recommendation to add CPT code 45380-XS. Modifier UA is also needed for Medi-Cal, 45380-UA-XS",0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to add CPT code 45381,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree with SmarterDX recommendation to revise CPT code 43235-UA to 43239-UA,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,Agree per Op note,0.3612,Positive,0.0,0.0,OP_GI,ucla
+ACCEPTED,"Agree per SmarterDX rational, also added modifier XS to code 43239 per CPT guidance",0.3612,Positive,0.0,0.0,OP_GI,ucla
+REJECTED_BUT_POSTED,"Not able to locate a provider's note for the patient, only able to see the orders",0.0,Neutral,0.08333333333333333,0.75,ED_EM,duke
+REJECTED_BUT_POSTED,pending in work Que,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Provider is an ED Resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Provider is a resident and saw the patient in the ED with the attending MD Miriam Stone,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Patient was not seen by provider -AMA,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,CPT 93459 LHC w/bypass graft was coded and is correct per the documentation in the OP report.,0.0,Neutral,0.0,0.0,OP_CCL,mcl
+,Please review why 92920-LD was not recommended,0.1798,Positive,0.0,0.0,OP_CCL,mcl
+REJECTED,"2nd rabies vaccine, only the 1st vaccine is billable",0.0,Neutral,0.0,0.5,ED_EM,duke
+REJECTED,"CPT 33285 was coded for the insertion of the loop recorder per the operative note. Patient had a removal of loop recorder and a new one placed in the same encounter. 33286 cannot be coded on the same visit as 33285, as this was a replacement and the removal is bundled in the insertion.",0.0,Neutral,0.04545454545454545,0.23484848484848486,OP_CCL,mcl
+ACCEPTED,"Agree with recommendation of 33264 and removing 33263. Documentation shows that this was a removal and replacement of an existing BiV defibrillator. 33264 is for the removal and replacement of a multi-lead (biventricular) system, while 33263 is for removal and replacement of a dual lead system. Documentation in the Op report shows that this is a a multi-lead system. "" Successful pulse generator change of a biventricular implantable cardioverter defibrillator.""",0.743,Positive,0.75,0.95,OP_CCL,mcl
+ACCEPTED,"Agree with recommendation of 33264 and removing 33231. Documentation shows that this was a removal and replacement of an existing BiV defibrillator. 33264 is for the removal and replacement of a multi-lead (biventricular) system, while 33231 is for the initial insertion or replacement of a generator without new lead insertion.",0.3612,Positive,0.06818181818181818,0.22727272727272727,OP_CCL,mcl
+REJECTED,"CPT 33285 was coded for the insertion of the loop recorder per the operative note. Patient had a removal of loop recorder and a new one placed in the same encounter. 33286 cannot be coded on the same visit as 33285, as this was a replacement and the removal is bundled in the insertion.",0.0,Neutral,0.04545454545454545,0.23484848484848486,OP_CCL,mcl
+REJECTED,"CPT 33285 was coded for the insertion of the loop recorder per the operative note. Patient had a removal of loop recorder and a new one placed in the same encounter. 33286 cannot be coded on the same visit as 33285, as this was a replacement and the removal is bundled in the insertion.",0.0,Neutral,0.04545454545454545,0.23484848484848486,OP_CCL,mcl
+,"CPT code 93567 are already charged.
+Issue: Hard coded charge 93567 did not interface under Relevant charges.",-0.5106,Negative,0.05416666666666667,0.7208333333333333,OP_CCL,mcl
+REJECTED,"CPT code 33249, 33225 are already charged. CCL 33233  was not recommended, pls review why
+Issue: Hard coded charges 33249, 33225 and 33233 did not interface under Relevant charges.",-0.7363,Negative,0.05416666666666667,0.7208333333333333,OP_CCL,mcl
+,"CPT 93460 is already charged, along with 92920-LD. 
+Issue: Hard coded charges 93460 and 92920-LD did not interface under Relevant charges.",-0.6597,Negative,0.05416666666666667,0.7208333333333333,OP_CCL,mcl
+REJECTED,Provider is not listed as one of the billable providers,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Provider assumed care of the patient and is not billable,0.4939,Positive,0.0,0.0,ED_EM,duke
+REJECTED,"Patient presents for 4th rabies vaccine, only the 1st vaccine is billable",0.0,Neutral,0.0,1.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Provider is the split shared attending with NP Leleux,0.6739,Positive,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Resident assumed the patient's care and is not billable,0.4939,Positive,0.0,0.0,ED_EM,duke
+,"CPT 93458 is already charged. 
+Issue: Hard coded charge 93458 did not interface under Relevant charges",-0.5106,Negative,0.05416666666666667,0.7208333333333333,OP_CCL,mcl
+REJECTED,Provider is a resident that assumed care of patient and is not billable.,0.4939,Positive,0.0,0.0,ED_EM,duke
+REJECTED,Provider is not listed as one of the billable OB providers,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Patient presents for follow up for rabies vaccine series and is not billable.,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"CPT 93458 is already charged. 
+Issue: Hard coded charge 93458 did not interface under Relevant charges",-0.5106,Negative,0.05416666666666667,0.7208333333333333,OP_CCL,mcl
+,"CPT 93458 is already charged. 
+Issue: Hard coded charge 93458 did not interface under Relevant charges",-0.5106,Negative,0.05416666666666667,0.7208333333333333,OP_CCL,mcl
+,"CPT 92960 is already charged. 
+Issue: Hard coded charge 92960 with revenue code 0481 did not interface in SmarterCharges module",-0.296,Negative,-0.2916666666666667,0.5416666666666666,OP_CCL,mcl
+ACCEPTED,Not a billable provider for OB,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,IPA note,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Not a billable provider for OB,0.0,Neutral,0.0,0.0,ED_EM,duke
+,billed with incorrect provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Resident saw patient in the Emergency dept,-0.3818,Negative,0.0,0.0,ED_EM,duke
+,Pending in 3m,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in EPIC workque,0.0,Neutral,0.1,0.4,ED_EM,duke
+,patient was seen with 2 attending physicians,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in charge Review WQ,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Coder marked account as non-bill in 3M,0.0,Neutral,0.1,0.6,ED_EM,duke
+REJECTED,"Dr. Joshua Sink is a resident, the documentation needs co-signature and this is a Cardiac Catheterization Pre-Procedure notes",0.0,Neutral,-0.05,0.0,IP_EM,duke
+REJECTED,"this is a PA for Center for Blood Conservation  Ivette Alvarez, PA-C
+Center for Blood Conservation
+Preop Anemia Clinic",0.0,Neutral,-0.1,0.1,IP_EM,duke
+SDX_CLOSED,In Review: Champion Cosette Dechant is a resident. Notes would need a co-signature and notes state Brief CCU note,0.5994,Positive,0.0,0.3333333333333333,IP_EM,duke
+SDX_CLOSED,E/M 99284 was billed with is ED E/M. This was a consult and patient has Medicare will put on review for team to research,0.0,Neutral,0.0,0.0,IP_EM,duke
+,in Charge Capture duplicate,0.0,Neutral,0.0,0.0,IP_EM,duke
+ACCEPTED,Provider is not listed as billing provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Provider is not listed as billing provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Missing the physical exam/provider stated the patient was not seen by him after queries sent,-0.296,Negative,-0.1,0.09642857142857142,ED_EM,duke
+,pending in EPIC work Que,0.0,Neutral,0.1,0.4,ED_EM,duke
+,Provider is ED Resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,IPA Note,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Patient seen at DRAH and DRAH account was billed,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,OB provider is not on the list of billable providers,0.0,Neutral,0.0,0.0,ED_EM,duke
+,billed with NP Leleux,0.4824,Positive,0.0,0.0,ED_EM,duke
+REJECTED,triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,patient was seen multiple times with different providers on the same day,0.0,Neutral,0.0,0.24166666666666667,ED_EM,duke
+REJECTED,These are for ECHO and Cardioversion procedures,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,charge correction performed for Shaheen due to the patient was transferred from DRAH and DRAH was billed,0.0,Neutral,-0.125,0.375,ED_EM,duke
+,pending in work Que in EPIC,0.0,Neutral,0.1,0.4,ED_EM,duke
+,pending in work Que in EPIC,0.0,Neutral,0.1,0.4,ED_EM,duke
+REJECTED,Nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"03/10/2026 CHAMIS, ANNA LISA billed for ECHO 93312",0.0,Neutral,0.0,0.0,IP_EM,duke
+,03/10/2026 pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,OB provider is not listed as one of our billing providers,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"billed with attending provider Song, Sheena",0.0,Neutral,0.0,0.0,ED_EM,duke
+,"billed with attending provider Wogu, Brian",0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,provider Jada Phillips is an ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Provider in NP Leleux,0.4824,Positive,0.0,0.0,ED_EM,duke
+ACCEPTED,OB provider is not on the OB providers list,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Provider is ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Provider is ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+,ED resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Resident Jada Phillips was the ED resident with attending Bruce Derrick,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"Julie Leleux, NP is an ED provider or DRH ED - this provider is one of a few that have Internal Medicine as the Specialty in the SER record.",0.4824,Positive,-0.1,0.05,ED_EM,duke
+SDX_CLOSED,03/05/2026 In review Cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,In review. Per EPIC DOS is 02/26/2026 this is a brief cardiology note will have team review for correct E/M,0.0,Neutral,0.05,0.3666666666666667,IP_EM,duke
+,in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,In review for correct E/M very short cardiology note,0.0,Neutral,0.0,0.39,IP_EM,duke
+,"02/26/2026 Duplicate, Pulmonary Disease not cardio",0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,case manager and RN,0.0,Neutral,0.0,0.0,IP_EM,duke
+,in charge review/duplicate,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,02/25/2026 In review Co-sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Correct DOS in EPIC 02/24/2026,0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,in EPIC DOS is 02/26/2026 Needs co-signature In Review,0.0,Neutral,0.1,0.4,IP_EM,duke
+REJECTED,02/25/2026 this is RN notes and dietitian notes,0.0,Neutral,0.0,0.0,IP_EM,duke
+,in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,split shared account,0.34,Positive,0.0,0.0,ED_EM,duke
+ACCEPTED,Provider is not one of our billing providers,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Processed on 2/14,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,"OB provider, resident Lamani Adkins & attending Morgan Brown is not one of our OB providers that we bill for.",0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/17,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/13,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,IPA note,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/12,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,triage note,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/13,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/13,0.0,Neutral,0.0,0.0,ED_EM,duke
+,03/02/2026 Duplicate by Pulmonary Disease not cardiovascular,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Duplicate 02/26/2026 this is Internal Meds instead of Cardiovascular,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate correct DOS 02/24/2026,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Duplicate billed as ED 99285 ED visit,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/26/2026 ED Provider billed 99285 this is a duplicate,0.0,Neutral,0.0,0.0,IP_EM,duke
+,This is an ED visit charge Pitre Christopher is an ED provider,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate this is Internal Medicine and billed critical care,0.2263,Positive,0.0,0.4,IP_EM,duke
+SDX_CLOSED,in review Co-signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/24/2026 duplicate Internal Meds,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/24/2026 duplicate Internal Meds,0.0,Neutral,0.0,0.0,IP_EM,duke
+,this is Internal Meds duplicate,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate this is ED,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate this is Internal Meds not Cardio,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/23/2026 Hardison Jeremy MD is Pulmonary Disease and Critical Care billed,0.2263,Positive,0.0,0.8,IP_EM,duke
+,ED Provider,0.0,Neutral,0.0,0.0,IP_EM,duke
+,processed on 2/12,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Patient was transferred to Duke Emergency Hospital and per compliance only the Duke Emergency hospital can be billed,-0.6369,Negative,0.0,1.0,ED_EM,duke
+REJECTED,Nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse's notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"02/23/2026 Schulze, Steven Curtis MD is an ED provider",0.0,Neutral,0.0,0.0,IP_EM,duke
+,"02/23/2026 billed with E/M 99281 Anwar, Muhammad Ahmed MD Anesthesiology",0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/24/2026 Kazan Rania Duplicate this is Internal Meds,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/24/2026 Macy Gary Edgar Duplicate this is Neurology,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,Consult in ED billed as E/M for ED 99284 In review. This is also Neurosurgery,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,need co signature,0.0,Neutral,0.0,0.0,IP_EM,duke
+,"Duplicate Balls, Jason PA is Hematology and Oncology",0.0,Neutral,0.0,0.0,IP_EM,duke
+,"Duplicate: Brogan, Joseph MD is Internal Meds",0.0,Neutral,0.0,0.0,IP_EM,duke
+,"Duplicate Bova, Marina Michelle NP is Pulmonary Disease",0.4824,Positive,0.0,0.0,IP_EM,duke
+,02/22/2026 Plonk Timothy ED provider,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"Rosenberg, Paul Brian MD billed for ECG Routine",0.0,Neutral,0.0,0.0,IP_EM,duke
+,processed on 2/11,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/12,0.0,Neutral,0.0,0.0,ED_EM,duke
+,IPA note,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/11,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Triage and nurse's notes/ED account is pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed with ED providers Jacobson/Whalen as a split shared,0.34,Positive,0.0,0.0,ED_EM,duke
+,processed with correct date of service 1/26/2027,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 3/11,0.0,Neutral,0.0,0.0,ED_EM,duke
+,99285 was billed,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,RN and Case Manager,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,02/20/2026 ED providers,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"Sefton, Grace, RN (Case Manager)",0.4215,Positive,0.0,0.0,IP_EM,duke
+REJECTED,": Farshidmehr, Catherine, RN (Registered Nurse)",0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"02/19/2026 Liao, Lawrence billed for ECG12lead",0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,in review co-sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED_BUT_POSTED,"nurse notes, the ED account is pending in 3M",0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/10,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/10,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/10,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/09,0.0,Neutral,0.0,0.0,ED_EM,duke
+,patient seen with ED provider only,0.0,Neutral,0.0,1.0,ED_EM,duke
+,patient was seen twice on 2/03 and only 1 encounter can be billed,0.0,Neutral,0.0,1.0,ED_EM,duke
+REJECTED,"Not billable, patient presents for second vaccine. Only the first vaccine is billable",0.0,Neutral,0.08333333333333333,0.4444444444444444,ED_EM,duke
+,processed on 2/10,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/10,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Patient was seen with MD Joseph Taylor on 2/02 at 1:28am and returned twice more on 2/02 and was billed with provider MD Mark Hill.,0.0,Neutral,0.5,0.5,ED_EM,duke
+REJECTED_BUT_POSTED,triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/04,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/09,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/09,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/09,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/09,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,triage and nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/09,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/06,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/08,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/08,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"02/26/2026 Hertz, Julian Thornton,  is ED provider and ED billed the critical care",0.2263,Positive,0.0,0.8,IP_EM,duke
+,02/26/2026 in charge review,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"Bonakdar Romin MD is ROMIN BONAKDAR, MD
+Durham Nephrology Associates, PA",0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/21/2026 pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+,03/01/2026 billed by pulmonary disease,0.0,Neutral,0.0,0.0,IP_EM,duke
+,processed on 2/08,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/07,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/07,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/07,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/07,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/07,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,processed on 2/06,0.0,Neutral,0.0,0.0,ED_EM,duke
+,03/03/2026 billed as discharge. Provider is Internal Meds,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Need Critical care minutes documented,0.2263,Positive,0.0,0.8,IP_EM,duke
+,Asbire is ED provider. ED billed this Critical care,0.1469,Positive,0.0,0.8,IP_EM,duke
+ACCEPTED,03/3/2026 99239 Time spent on discharge process: 45 minutes,0.0,Neutral,-0.1,0.1,IP_EM,duke
+,account is pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,account processed on 2/04,0.0,Neutral,0.0,0.0,ED_EM,duke
+,account processed on 2/07,0.0,Neutral,0.0,0.0,ED_EM,duke
+,account pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,account pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,account processed on 2/05,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Account is pending in 3M,0.0,Neutral,0.0,0.0,ED_EM,duke
+,account was processed on 2/05,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Disagree with SmarterDx recommendation for cpt 45378. colonoscopy pt  with family hx of colon CA.,-0.3818,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with SmarterDx, screening colonoscopy pt, not high-risk",-0.3818,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with SmarterDx, as enteroscopy to second portion of duodenum, no washing or brushing done,  APC done.",-0.5859,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with SmarterDx, screening, pt with history of polyps.",-0.3818,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with SmarterDx, screening colonoscopy with history of polyps.",-0.3818,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,"Colonoscopy with poor prep, only coded as far as scope could advance to sigmoid not pass splenic flexure.",-0.4767,Negative,-0.10000000000000002,0.8666666666666667,OP_GI,mcl
+REJECTED,ED Provider,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Discharge by Hughes Cardiothoracic Surgery 99239,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,RN notes,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,RN and Interventional Radiology notes only,0.0,Neutral,0.0,1.0,IP_EM,duke
+SDX_CLOSED,02/18/2026 Critical Care notes needed,0.2263,Positive,0.0,0.8,IP_EM,duke
+,Processed with Dr. Francis on 2/04,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,02/19/2026 Over 30 minutes Time spent on discharge process:  >30 minutes,0.0,Neutral,-0.1,0.1,IP_EM,duke
+,02/22/2026 Critical Care billed by ED,0.2263,Positive,0.0,0.8,IP_EM,duke
+ACCEPTED,99239 Time spent on discharge process: >30 minutes,0.0,Neutral,-0.1,0.1,IP_EM,duke
+REJECTED,"02/23/2026 RN Meacham, Amber, RN (Registered Nurse)",0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,needs signature,0.0,Neutral,0.0,0.0,IP_EM,duke
+ACCEPTED,"Agree with SmarterDX recommendation to add 43259 (remove 43237). There is mention on the operative report that the EUS included stomach, duodenum, GE junction and the surrounding structures.",0.3612,Positive,0.0,0.0,OP_GI,mcl
+,ED only,0.0,Neutral,0.0,1.0,IP_EM,duke
+ACCEPTED,Agree with SmarterDX recommendation to add 45380 (remove 45378). There is mention on the colonoscopy report that a random biopsy was obtained and there is also a path report to support the biopsy.,0.6369,Positive,-0.5,0.5,OP_GI,mcl
+REJECTED,"Disagree with Smarter DX recommendation to add 45378. In the Findings section of the colonoscopy report it mentions that they could not advance the scope beyond the sigmoid colon, due to tortuosity and fixation of the colon in this area of severe diverticulosis. This is correctly coded as a sigmoidoscopy.",-0.7865,Negative,-0.125,0.375,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to add 45378 (remove 45330). This was a colonoscopy to the splenic flexure and the correct CPT code is 45378.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with SmarterDX recommendation to add 43235. XU modifier should also be added to 43235 to show that it was separate from 91035.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+,Otolaryngology saw patient and was billed on 1/20/2026,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,"Agree with adding 45385, but also should have the PT modifier as this was initially performed as part of a screening (This was already added prior but after the data was pulled.)",0.1901,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with SmarterDX to add CPT code 43274. Smarter DX should have recommended addition of CPT code 43242. Smarter DX should have recommended removal of 43238, 43273 and 43277.",-0.0941,Negative,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with adding 43239.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,Agree with recommended 43242 instead of 43238.,0.5106,Positive,0.0,0.0,OP_GI,mcl
+ACCEPTED,"Agree with recommended 43262 instead of 43273. We can also have code 43264 (which was not recommended by SmarterDX, but soft coded) as there is documentation that sludge was removed from the biliary duct during the procedure.",0.2153,Positive,0.1,0.35,OP_GI,mcl
+ACCEPTED,Agree with recommended 43259 instead of 43237.,0.5106,Positive,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with 43259 as 43237 is on the account and includes all of the listed structures for EUS exam, where 43259 is only 1 or 2 structures.",-0.3818,Negative,0.0,1.0,OP_GI,mcl
+REJECTED,Disagree with 45378 as a colonoscopy with a biopsy was performed and documented.,-0.3818,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,"Disagree with adding 43238. 43242 is already coded on the account and this includes EUS of more than 1 region with a biopsy, which probe was documented as taking a biopsy of an enlarged lymph node in the porta hepatis, but all of the other structures were visualized as well.",0.2144,Positive,0.1875,0.4375,OP_GI,mcl
+REJECTED,"Do not agree with SmarterDX 43259 CPT code, as a FNA was performed according to the OP report and CPT 43259 is for a diagnostic EUS.
+(Account updated by coding after data pull)",-0.2755,Negative,0.0,0.0,OP_GI,mcl
+PENDING,FNA with EUS cpt 43238 (documentation includes duodenum) and EGD with bx cpt 43239 were done,0.0,Neutral,0.0,0.0,OP_GI,mcl
+PENDING,"Disagree - EUS with FNA was done, cpt 43242. EGD not done",-0.3818,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,43242 includes a biopsy during the procedure. There is no documentation to support that a biopsy was performed during this procedure. 43259 is the correct CPT code based on the documentation.,0.128,Positive,0.0,0.0,OP_GI,mcl
+REJECTED,Disagree - Codes should be 43261-XU and 43274. There is documentation to support that a biopsy was performed during the procedure and also a stent was placed. 43262 would be included in the placement of the stent. Removed 43273 coded by coder as this is not supported.,-0.2173,Negative,0.0,0.0,OP_GI,mcl
+REJECTED,Emergency Psychiatry - Initial Evaluation,-0.3818,Negative,0.0,0.0,IP_EM,duke
+SDX_CLOSED,signature needed In review,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,Patient was seen twice on the same day with the PA-Lau and the attending - Siewney. It was previously billed with Siewney.,0.0,Neutral,-0.08333333333333333,0.14583333333333331,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Pending in workQue,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"Patient presents for 3rd rabies vaccine injection and is not billable, only the initial rabies vaccine is billable",0.0,Neutral,0.0,0.3333333333333333,ED_EM,duke
+REJECTED,Provider is not one of our OBGYN providers,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage and nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"Patient presents for repeat rabies vaccine and is not billable, the initial visit for rabies vaccine would be billable only.",0.0,Neutral,0.0,0.5,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,02/16/2026 case management and Obesity providers,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,in review; signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,OB charged/billed,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,02/10/2026 RN,0.0,Neutral,0.0,0.0,IP_EM,duke
+,DOS should be 02/14/2026 for Anton and Patel 99233 per EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,02/07/2026 CO sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,02/12/2026 the patient has Trillium Health and this is a consult.,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Ortho consult billed previously,0.0,Neutral,-0.16666666666666666,0.16666666666666666,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,This is a split shared visit with NP- Julie Leleux and MD-Kale Whalen. This was billed with the NP only due to the MD attestation did not meet the split shared guidelines.,0.7865,Positive,-0.0625,0.6875,ED_EM,duke
+REJECTED,"this is the triage note and is not billable, the ED visit was billed previously on 1/26/2026",0.0,Neutral,-0.16666666666666666,0.16666666666666666,ED_EM,duke
+REJECTED,nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse Notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,02/10/2026 this was billed by ED not cardio,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/10/2026 ED Dr billed also wrong DOS should be 02/09/2026,-0.4767,Negative,-0.5,0.9,IP_EM,duke
+POSTED_AFTER_REVIEW,Needs charge correction Over 30 minutes should be 99239,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,02/11/2026 needs signature,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,02/10/2026 ED provider,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,02/09/2026 signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+,DOS was incorrect in EPIC; Correction has been made.,0.0,Neutral,0.1,0.4,IP_EM,duke
+,02/08/2026 RN for ED,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/08/2026 duplicate in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,"Smarterdx states DC 99239 per EPIC this is not a DC, patient discharge notes on 02052026",0.0,Neutral,0.1,0.4,IP_EM,duke
+,02/07/2026 ED notes not cardiovascular,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,duplicate: EPIC DOS 02/01/2026 Smarterdx DOS 02/02/2026 EPIC is correct,0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,"Smarterdx asked for 99291 and 99292 I can't find any critical care notes, only documentation for different provider not CC",0.6324,Positive,0.0,0.7999999999999999,IP_EM,duke
+SDX_CLOSED,02/06/2026 co signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/06/2026 in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,co sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+,This has been billed and sitting in pending charges.  should be 99254,-0.2732,Negative,0.0,0.0,IP_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse & triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+SDX_CLOSED,co signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,02/05/2026 co-sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,co-signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,signature needed  for critical care,0.2263,Positive,0.0,0.8,IP_EM,duke
+REJECTED,Posey Adam RN only,0.0,Neutral,0.0,1.0,IP_EM,duke
+,01/30/2026 duplicate in charge router,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,IPA note/not billable,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Documentation support 99283 not found on DOS 12/29/2025,0.4019,Positive,0.0,0.0,ED_EM,duke
+,Charge is pending in EPIC,0.0,Neutral,0.1,0.4,ED_EM,duke
+REJECTED,ED,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,co sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,co sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,02/04/2026 co sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,case manager,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,nurse's notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Nurse's notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+SDX_CLOSED,01/31/2026-02/05/2026 need co signatures,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,01/31/2026 cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,co sign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+,02/14/2026 in charge router,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+SDX_CLOSED,cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,lwbs,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+SDX_CLOSED,01/28/2026 in review. Smarterdx dos 01/28/2026 EPIC 01/27/2026 Critical care notes needed,0.2263,Positive,0.05,0.6000000000000001,IP_EM,duke
+,01/31/2026 and 02/01/2026 both duplicate in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+,01/28/2026 duplicate in charge review,0.0,Neutral,0.0,0.0,IP_EM,duke
+,01/28/2026 in charge review Duplicate,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,02/02/2026 cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Orthopaedic,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage Notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,01/27/2026 duplicate billed by anesthesiology,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,need cosign,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,Needs attending cosign,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Patient seen with IPA and another ED physician on the same day. IPA is not billable,0.0,Neutral,0.0,0.125,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,02/02/2026 in charge review,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,01/24/2026 in review needs co-signature,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,01/22/2026 the only DOS I see for this provider is 01/21/2026 and is  billed 99282,0.0,Neutral,0.0,1.0,IP_EM,duke
+REJECTED,01/23/2026 RN,0.0,Neutral,0.0,0.0,IP_EM,duke
+,x,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,In review Cosign needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+ACCEPTED,blue cross blue shied does not accept consults.  This should be a initial 99223,-0.2924,Negative,0.0,0.05,IP_EM,duke
+,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+SDX_CLOSED,waiting on signature,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,waiting on Co-Signature,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"patient presents for 2nd rabies vaccine, only the first visit for rabies vaccine is billable",0.0,Neutral,0.08333333333333333,0.4444444444444444,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,01/18/2026 this is billed in the ED/Emergency dept 99291,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+SDX_CLOSED,01/20/2026 In Review provider signature needed,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"99233 for DOS 11/16/25 s pending in EPIC charge review. Level was billed based on MDM, not time, 99233 is correct.",0.0,Neutral,0.1,0.4,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Pending/Incomplete documentation,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Not a billable documentation,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,duplicates pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,charge is in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,all DOS for Internal Meds are duplicates,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+ACCEPTED,Provider is a Resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+ACCEPTED,Provider is a Resident - FYI,0.368,Positive,0.0,0.0,ED_EM,duke
+REJECTED,Rejected - Community Provider - No professional billing,-0.6705,Negative,-0.05,0.1,ED_EM,duke
+ACCEPTED,Provider is a Resident - FYI,0.368,Positive,0.0,0.0,ED_EM,duke
+ACCEPTED,Provider is a resident - FYI,0.368,Positive,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,nurse's notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,01/14/2026 duplicate in epic,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in epic billed under oncology,0.0,Neutral,0.1,0.4,IP_EM,duke
+,duplicate in epic billed under Oncology,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/11/2026 pending in EPIC by oncology,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/10/2026 duplicate in charge review billed by Oncology not Internal Meds,0.0,Neutral,0.0,0.0,IP_EM,duke
+,01/09/2026 duplicate in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_REJECTED,OBGYN,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,duplicate for Internal Meds this is billed by psychiatry,0.0,Neutral,0.0,0.0,IP_EM,duke
+,all Internal Medicine dates of service are pending in EPIC,0.0,Neutral,0.05,0.2,IP_EM,duke
+,01/11/2026 duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in epic,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/10/2026 pending in EPIC 99239,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/09/2026 duplicate billed by oncology in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,in pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC this is OBGYN billed,0.0,Neutral,0.1,0.4,IP_EM,duke
+REJECTED,OB/GYN treated this patient,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate E/M 99236,0.0,Neutral,0.0,0.0,IP_EM,duke
+,in pending in EPIC 99236,0.0,Neutral,0.1,0.4,IP_EM,duke
+,duplicate 01/07/2026,0.0,Neutral,0.0,0.0,IP_EM,duke
+,01/06/2026 Duplicate billed in EPIC Hematology,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/08/2026 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Duplicate pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Internal Meds: 01/06 -01/12/2026 are pending in EPIC duplicates,0.0,Neutral,0.05,0.2,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+SDX_CLOSED,Duplicate billed in EPIC wrong DOS will request charge correction for DOS,-0.4767,Negative,-0.2,0.65,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,01/06/2026 this is Oncology,0.0,Neutral,0.0,0.0,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,"Duplicates in Internal Meds are in pending 01/05/2026, 01/06,01/07, 01/09, 01/10, and 01/12/2026",0.0,Neutral,0.0,0.0,IP_EM,duke
+,01/05/2026 duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/08/2026 duplicate pending in EPIC but billed by General Meds,0.0,Neutral,0.07500000000000001,0.45,IP_EM,duke
+,01/08/2026 Palliative care medicine,0.4939,Positive,0.0,0.0,IP_EM,duke
+REJECTED,D/C by vascular surgery,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,01/16/2026 In Review need attending signature,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate EPIC Oncology billed 01/07/2026,0.0,Neutral,0.1,0.4,IP_EM,duke
+,OB GYN billed 01/07/2026,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED_BUT_POSTED,Triage note is not billable; patient was seen with another provider with further work up,0.0,Neutral,0.0,0.5,ED_EM,duke
+REJECTED,nurse notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,charges pending,-0.2732,Negative,0.0,0.0,ED_EM,duke
+,Duplicated billed in EPIC but this is an ED provider and visit.,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Duplicate in charge router 01/08/2026,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate pending in EPIC as 99239,0.0,Neutral,0.1,0.4,IP_EM,duke
+,All Internal Meds are duplicate in Charge Router.,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate in charger router,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate in charge router,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Duplicate Correct DOS is and billed is 01/07/2026,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,duplicate in pending,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Provider exam completed on 11/23/2025 - Nurse note filed 11/24/2025,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"DOS suggested is the date the resident notes were filed:  Original Note by McGann, Madison Rae, MD (Resident) filed at 11/22/2025  1:45 PM",0.3182,Positive,0.375,0.75,ED_EM,duke
+ACCEPTED,01/05/2026 correct E/M 99239,0.0,Neutral,0.0,0.0,IP_EM,duke
+,01/05/2026 billed as psychiatry,0.0,Neutral,0.0,0.0,IP_EM,duke
+,duplicate in pending billed as 99239,0.0,Neutral,0.0,0.0,IP_EM,duke
+ACCEPTED,This note is not attested and needs it because resident saw patient,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_REJECTED,All IM charges sitting in Pending charges,-0.4939,Negative,0.0,0.0,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,01/06/2026 in EPIC Charge router,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/05/2026 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+REJECTED,DOS 01/02/2026 not billed in EPIC charges are for General Surgery,-0.2732,Negative,0.07500000000000001,0.45,IP_EM,duke
+,billed in EPIC under Cardiovascular disease,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/01/2026 billed in EPIC by psychiatry,0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,I can't find critical care notes or any workup for this DOS and critical care,0.0603,Positive,0.0,0.8,IP_EM,duke
+,12/30/2025 duplicate billed by thoracic disease,0.0,Neutral,0.0,0.0,IP_EM,duke
+,"1/11, 12, 13 DOS are duplicate pending in EPIC",0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/10 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,1/9 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/06 duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/04 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/02/2026 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/01/2026 pending in EPIC. This isn't internal meds. Billed by Infectious Disease,0.0,Neutral,0.05,0.2,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/27/2025 duplicate pending in EPIC billed as 99223,0.0,Neutral,0.1,0.4,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage note,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Pending in EPIC 99233 01/04/2026,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC 99232 01/09/2026,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,charge review in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Billed by pediatrics Duplicate billed in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,billed by Oncology,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+REJECTED,IPA note,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Critical care is not billable due to the critical care note is not complete,0.4215,Positive,-0.04375,0.59375,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,duplicate in EPIC billed as 99239,0.0,Neutral,0.1,0.4,IP_EM,duke
+,duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Duplicate discharged by Pediatrics not Internal Meds,0.0,Neutral,0.0,0.0,IP_EM,duke
+,billed but in EPIC a different DOS 12/24/2025. Per documentation 12/24/2025 is the correct DOS,0.0,Neutral,0.05,0.5,IP_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,patient left before seen by provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,patient left before seen by the provider,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Diaz Drew is the resident,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Triage notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,These are nurses' notes,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Critical care billed and supported. Patient became agitated and combative attempting to hit/bite the staff and was restrained.,0.0516,Positive,0.0,0.8,ED_EM,duke
+ACCEPTED,Agree with 99284.,0.3612,Positive,0.0,0.0,ED_EM,duke
+REJECTED,Neurology consult,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED_BUT_POSTED,Patient seen in Triage by provider and see with an additional provider later,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Agree with 99282,0.3612,Positive,0.0,0.0,ED_EM,duke
+,"Tran, Danh is the resident",0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"""Agree with PT modifier
+CPT 45385 is not supported based on the documentation. 
+CPT 45385 should only be assigned when the physician documents removal of a lesion using a snare technique. In this case, there is no mention of snare technique used for the colonoscopy.  
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Surgical Pathology Report
+— Inpatient Patient Summary""",-0.1685,Negative,0.0,0.55,OP_GI,mcl
+,"Agree with 99284, moderate COPA and moderate risk",0.1027,Positive,0.0,0.7,ED_EM,duke
+REJECTED,"""CPT 45380 is not supported based on the documentation. 
+ Documentation supports 45331. Procedure performed was sigmoidoscopy with biopsy. Colonoscopy was not performed, as scope was unable to be passed further. 
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Surgical Pathology Report
+— Inpatient Patient Summary""",0.1376,Positive,-0.16666666666666666,0.3666666666666667,OP_GI,mcl
+ACCEPTED,Agree with recommendation for CPT code. There is documentation to support that a biopsy was taken during the colonoscopy. Do not agree with PT modifier.,0.4749,Positive,0.0,0.0,OP_GI,mcl
+REJECTED,"""CPT 43235 is not supported based on the documentation. 
+ Documentation supports 43245. Procedure was performed for a dilation of a jejunal stricture. 
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Surgical Pathology Report
+— Inpatient Patient Summary""",0.1376,Positive,0.0,0.1,OP_GI,mcl
+,Agree with 99284.  Chronic back pain with Toradol given by injection.,-0.2023,Negative,0.0,0.0,ED_EM,duke
+ACCEPTED,Agree with recommendation.,0.3612,Positive,0.0,0.0,OP_GI,mcl
+REJECTED,"""Agree with PT modifier
+CPT 45385 is not supported based on the documentation. 
+CPT 45385 should only be assigned when the physician documents removal of a lesion using a snare technique. In this case, there is no mention of snare technique used for the colonoscopy.  
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Surgical Pathology Report
+— Inpatient Patient Summary""",-0.1685,Negative,0.0,0.55,OP_GI,mcl
+REJECTED,"""CPT 45380 is not supported based on the documentation. 
+CPT 45380 should only be assigned when the physician documents a colonoscopy with a biopsy. In this case, there is mention of polypectomy with cold snare technique used during the colonoscopy.  45385 is used when there is a polypectomy with a snare technique, either cold or hot snare.
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Surgical Pathology Report
+— Inpatient Patient Summary""",-0.2411,Negative,-0.19,0.79,OP_GI,mcl
+ACCEPTED,99285 for 11/21 was missed,-0.296,Negative,0.0,0.0,ED_EM,duke
+REJECTED,"""CPT 45385 is not supported based on the documentation. 
+CPT 45385 should only be assigned when the physician documents removal of a lesion using a snare technique. In this case, there is no mention of snare technique used for the colonoscopy.  
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Surgical Pathology Report
+— Inpatient Patient Summary""",-0.4874,Negative,0.0,0.55,OP_GI,mcl
+,"Agree with 99284, account was processed previously with an incorrect provider",0.3612,Positive,-0.16666666666666666,0.16666666666666666,ED_EM,duke
+,Account pending in work Que,0.0,Neutral,0.0,0.0,ED_EM,duke
+,account was billed with Darcy Malican and Harajeshwar Kohli as split shared,0.34,Positive,0.0,0.0,ED_EM,duke
+REJECTED,"Agree with 99283, however it's missing the attestation for Cecil and queries were sent",0.0772,Positive,-0.2,0.05,ED_EM,duke
+REJECTED,"Disagree with adding CPT code 45380 for Colonoscopy with biopsy. 
+No biopsies were obtained during the colonoscopy; instead, all biopsy samples were collected during the EGD procedure. 
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Surgical Pathology Report
+— Inpatient Patient Summary",-0.5859,Negative,0.0,0.1,OP_GI,mcl
+REJECTED,"Disagree with adding CPT 43239 EGD with biopsy. There is no mention of biopsy in the Operative report. 
+CPT procedure codes must not be abstracted from the following documents:
+— Intraoperative record documents
+— Discharge Instructions
+— Inpatient Patient Summary
+
+Under Rationale, Procedure Description there is mention of Discharge Summary. There is no discharge summary documentation only discharge instructions which we do not code from.
+Under Ancillary Details: ""The operative report notes Botox injection into the lower esophageal sphincter but also explicitly states biopsies were taken and sent to pathology, with follow-up on biopsy results recommended."" No documentation of biopsies taken under the Operative report.",-0.6369,Negative,0.0,0.55,OP_GI,mcl
+REJECTED,"COPA is Moderate with chronic exacerbation of illness, Data is Moderate and Risk is high",-0.5859,Negative,0.05333333333333334,0.6466666666666666,ED_EM,duke
+REJECTED,"Agree with 99284, however attestation is missing for Cecil and queries were sent",0.0772,Positive,-0.2,0.05,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,"Agree with PT modifier. 
+CPT 45385 is not supported based on the documented technique. 
+CPT 45385 should only be assigned when the physician documents removal of a lesion using a snare technique. In this case, the procedure note specifies the use of cold forceps, which aligns with Colonoscopy with biopsy and therefore maps to CPT 45380, not 45385. 
+CPT procedure  codes must not be abstracted from the following documents:
+— Endoscopy Intra‑Procedure Record
+— Discharge Instructions
+— Surgical Pathology Report
+
+Under ""Rationale – Procedure Description and Ancillary Details,"" it correctly states that CPT 45385 is not supported because the documented method was cold forceps, not snare. 
+However, the Reconciler Logic is incorrectly suggesting CPT 45385. This logic does not align with the clinical documentation.",-0.1088,Negative,-0.3,0.775,OP_GI,mcl
+REJECTED,Coded in EPIC DOS is 12/31/2025 not 01/01/2026,0.0,Neutral,0.1,0.4,IP_EM,duke
+,DOS 01/01/2026 and 01/02/2026 are duplicate and billed in EPIC under Sharma Amit Infectious disease,0.0,Neutral,0.1,0.4,IP_EM,duke
+,both DOS 01/01/2026 and 01/02/2026 are pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,"Sharma, Amit Munshi, MD in Infectious disease. This was already billed in EPIC",0.0,Neutral,0.1,0.4,IP_EM,duke
+,coded in EPIC as 99239 agree with EPIC 35 minutes,0.3612,Positive,0.1,0.4,IP_EM,duke
+,12/31/2025 duplicate in charge router,0.0,Neutral,0.0,0.0,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Both GI and Internal Medicine are all sitting in the pending bucket and have all been charged,-0.2023,Negative,0.0,0.0,IP_EM,duke
+,Both GI and Internal Medicine are all sitting in the pending bucket and have all been charged,-0.2023,Negative,0.0,0.0,IP_EM,duke
+,All Internal Medicine charges are sitting in the pending bucket.,-0.2732,Negative,0.0,0.0,IP_EM,duke
+SDX_CLOSED,In Review in EPIC billed 99236,0.0,Neutral,0.1,0.4,IP_EM,duke
+,In pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,in EPIC under charge router 12/27/2025,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Pending in EPIC billed as 99232,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/04/2026 Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/02/2025 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,01/01/2026 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,Charges in EPIC under charge review. In review due to agree with Smarterdx E/M,0.1027,Positive,-0.012499999999999997,0.3875,IP_EM,duke
+SDX_CLOSED,In Review: the DOS in EPIC is 12/24/2025 billed in EPIC as 99215. The patient has Medicare,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Charges suggested for incorrect DOS - patient seen 12/8/2025 and billed for Dr. Broadway.,-0.2732,Negative,0.0,0.0,ED_EM,duke
+,"DOS issue and the note is a from a Psychiatry Resident, not Emergency medicine.  Charges billed for Dr. Alkhawam on 12/8/2025 for the ED provider.",0.4585,Positive,0.0,0.0,ED_EM,duke
+,DOS issues still not corrected - SmarterDX has the filed date as the Service Date.,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"resident saw patient, IM. Stephen Smith signed off and billed under Nepho for date of service 12.25.2025",0.0,Neutral,0.0,0.0,IP_EM,duke
+,12/24/2025 Duplicate in pending EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+POSTED_AFTER_REVIEW,12/24/2025 In Review Discharge needs cosigner signature. Also notes by Cardio Vascular,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,12/23/2025 billed in EPIC 99223 by Dougherty Ashley Marie MD Family Medicine,0.0,Neutral,0.1,0.4,IP_EM,duke
+,DUPLICATE pending in EPIC 01/01/2026,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Coded in EPIC In Charge router,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Coded in Charge Router in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Coded in charge router in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/25/2025 coded in Charge Router,0.0,Neutral,0.0,0.0,IP_EM,duke
+SDX_CLOSED,In review not coded in EPIC. Discharge notes by Tristin Valdivia NP time spent 35 minutes,0.4824,Positive,0.0,0.25,IP_EM,duke
+,12/28/2025 Duplicate pending in EPIC 99232,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Duplicate pending in EPIC billed as 99232 DOS 12/27/2025,0.0,Neutral,0.1,0.4,IP_EM,duke
+,DOS 12/26/2025 duplicated in pending in EPIC billed as 99232,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/25/2025 Duplicate pending in  EPIC billed as 99232,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/24/2025 Duplicate pending in EPIC billed as 99232,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/23/2025 Duplicate pending in EPIC coded as 99232,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/22/2025 Duplicate in pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Discharge is 99239 Time spent on discharge process: 35 minutes. Billed in EPIC 99239,0.0,Neutral,0.0,0.25,IP_EM,duke
+,Duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/18/2025 Duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+ACCEPTED,Time spent on discharge process: 35 minutes. Correct DOS is 12/18/2025,0.0,Neutral,-0.1,0.1,IP_EM,duke
+SDX_CLOSED,Smarterdx suggest 99238 DOS 12/18/25. Not coded in EPIC Smarterdx provided RN notes only. Patient was discharged on 12/17/2025 by Cardiothoracic Surgery,0.0,Neutral,0.05,0.7,IP_EM,duke
+,Not coded in EPIC Smarterdx suggest 99238 with different DOS of 12/27/2025. Electronic signature only and different name for patient. Smarterdx Eddie Eason. EPIC Edgar Emerson DOS in EPIC 12/26/2025,0.0,Neutral,0.05000000000000001,0.5666666666666667,IP_EM,duke
+,12/27/2025 Time spent on discharge process: 35 minutes 99239 Coded in EPIC,0.0,Neutral,0.0,0.25,IP_EM,duke
+REJECTED,"12/26/2025 discharged by Oncology not internal meds 99239  billed in EPIC  for Patil, Matthew Milind MD Oncology",0.0,Neutral,0.05,0.2,IP_EM,duke
+ACCEPTED,Time spent on discharge process: 35 minutes E/M 99239,0.0,Neutral,-0.1,0.1,IP_EM,duke
+,Duplicate in pending. E/M 99239 over 35 minutes,0.0,Neutral,0.0,0.0,IP_EM,duke
+,.,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Duplicate billed in EPIC as 99239 Over 35 minutes,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/28/2025 Duplicate pending in EPIC E/M coded was 99222,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Duplicate pending in EPIC 12/28/2025,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Duplicate pending in EPIC E/M in EPIC is 99223,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Duplicate pending in EPIC E/M in EPIC is 99223,0.0,Neutral,0.1,0.4,IP_EM,duke
+,PENDING in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/22/2025 pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/21/2025 Duplicate pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+,12/20/2025 duplicate Pending in EPIC,0.0,Neutral,0.1,0.4,IP_EM,duke
+ACCEPTED,"Patient seen by Jessica Zimmerman, PA (Oncology), Attested by Poser, (Internal Medicine). There should be three charges 99291 which was billed, ACP, 99497, which was not billed.",-0.2732,Negative,0.0,0.0,IP_EM,duke
+REJECTED,"This suggested charge is a duplicate to 99291 already billed by Dr. Plonk who is Emergency Medicine, txn 16 if needed for EPIC reference.",-0.3818,Negative,0.1,0.4,IP_EM,duke
+,Already billed and should be 99239 35 minutes spent in discharge planning,0.0,Neutral,-0.1,0.1,IP_EM,duke
+,Incorrect DOS in SmarterDX - EPIC Filed: 11/29/2025  1:16 AM	 - Date of Service: 11/28/2025 10:24 PM - charges coded for 11/28/2025,-0.2732,Negative,0.1,0.4,ED_EM,duke
+,DOS in SmarterDX incorrect - EPIC Date of Service: 11/6/2025 10:15 PM - charge coded and billed on 11/6/25,0.0,Neutral,0.1,0.4,ED_EM,duke
+,Incorrect DOS in SmarteDX - pt was seen on 11/6/2025 - charges already coded,-0.2732,Negative,0.0,0.0,ED_EM,duke
+,DOS in SmarterDx incorrect - 11/7/2025 is the filed date - charges billed for Dr. Galson correctly on 11/6/2025,-0.2732,Negative,0.0,0.0,ED_EM,duke
+,Date of service incorrect in SmarterDX - accurate DOS is 11/6/2025 - case coded and billed correctly.,0.0,Neutral,0.4000000000000001,0.6333333333333333,ED_EM,duke
+,Charges posted for NP visit on same DOS 11/6/2025.  Service date in note is the filed date - actual service sate was 11/6/25 @ 9:04PM,0.2577,Positive,0.0,0.1125,ED_EM,duke
+ACCEPTED,discharge time 35 minutes 99239,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Both 12/24 and 12/25 were billed on time 35 minutes were spent.  99232 is appropriate.,0.0,Neutral,0.2,0.3,IP_EM,duke
+ACCEPTED,Jessica Stutts is an RN.  Eric Eugene Butteris is the discharge provider that needs to be billed,0.0,Neutral,0.0,0.0,IP_EM,duke
+,IM provider spent Time spent on discharge process: 45 minutes. Should be 99239  agree with what was billed,0.3612,Positive,-0.1,0.1,IP_EM,duke
+,Per documentation Over 35 minutes,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,Leleux only did an addendum on this date of service for discharge instructions,0.0,Neutral,0.0,1.0,ED_EM,duke
+REJECTED,Julie only did discharge instruction there is no discharge note,-0.296,Negative,0.0,1.0,ED_EM,duke
+,IM DOS 12/22/25: This is a duplicate note to a subsq charge for Neuro on the same DOS. This is a non billable resident for IM which was billed under Neuro already.,0.0,Neutral,0.0,0.125,IP_EM,duke
+SDX_CLOSED,DOS in Smarterdx is 12/17/2025 per EPIC 12/16/2025,0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,In review: in pending in EPIC for 99235,0.0,Neutral,0.1,0.4,IP_EM,duke
+ACCEPTED,12/17/2025 time spent 35 minutes not coded in EPIC,0.0,Neutral,0.0,0.25,IP_EM,duke
+ACCEPTED,Time spent on discharge process: 35 minutes,0.0,Neutral,-0.1,0.1,IP_EM,duke
+SDX_CLOSED,"In review, notes are in EPIC not billed/coded, however need signature/attestation and correct dos is 12/14/2025",0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,In review: pending for cosign needed for PA Student,0.0,Neutral,0.0,0.0,IP_EM,duke
+,Ginsberg saw patient in IPA,0.0,Neutral,0.0,0.0,ED_EM,duke
+,Provider date of service 11/9/2025,0.0,Neutral,0.0,0.0,ED_EM,duke
+,"Sewelson, Sara is the PA and was billed as the service provider. This is a Split Shared",0.34,Positive,0.0,0.0,ED_EM,duke
+,"Albin, Katherine is a resident",0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,LWBS,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Initial Provider Assessment note,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Initial Provider Assessment Note,0.0,Neutral,0.0,0.0,ED_EM,duke
+REJECTED,Discharge by anesthesiology. The notes provided by Smarterdx was Nurse only,0.0,Neutral,0.0,1.0,IP_EM,duke
+SDX_CLOSED,Discharge on 12/06/2025 by General Surgery not Internal Meds,0.0,Neutral,0.02500000000000001,0.25,IP_EM,duke
+ACCEPTED,Time spent on discharge process: 35 minutes,0.0,Neutral,-0.1,0.1,IP_EM,duke
+SDX_CLOSED,Discharge on 12/04/2025 by Vascular not Internal Medicine,0.0,Neutral,0.0,0.0,IP_EM,duke
+REJECTED,"12/13/2025 this was a discharge by a RN Leak, A'Jewel. gave dc packet and RX",-0.34,Negative,0.0,0.0,IP_EM,duke
+,billed in EPIC In pending status. Billed as 99232,0.0,Neutral,0.1,0.4,IP_EM,duke
+,Billed in EPIC as 99232 it is in pending status,0.0,Neutral,0.1,0.4,IP_EM,duke
+SDX_CLOSED,Discharge by Orthopedics also DOS is incorrect. Date of discharge was 12/03/2025 not 12/04/2025,0.0,Neutral,0.0,0.0,IP_EM,duke
+ACCEPTED,Provider documented 45 minutes of discharge time,0.0,Neutral,0.0,0.0,IP_EM,duke
+ACCEPTED,Provider documented Time spent on discharge process: 35 minutes,0.0,Neutral,-0.1,0.1,IP_EM,duke

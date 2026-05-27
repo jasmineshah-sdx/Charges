@@ -1,0 +1,7 @@
+﻿Metric,Section,Story,Grain,Dimension,Priority
+# of Closed Recommendations,Opportunity,Workload Management,Recommendation,"CPT_HCPCS_Code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case","High, key metric"
+Estimated $ Value of Closed Recommendations,Opportunity,Workload Management,Recommendation,"CPT_HCPCS_Code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case","High, key metric"
+Review Rate,Opportunity,Workload Management,Recommendation,"CPT_HCPCS_Code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case","High, key metric"
+# of recommendations in backlog (current snapshot),Opportunity,Workload Management,Recommendation,"CPT_HCPCS_Code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case",Medium
+Estimated $ value of recommendations in backlog (current snapshot),Opportunity,Workload Management,Recommendation,"CPT_HCPCS_Code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case",Medium
+# of In Review Recommendations,Opportunity,Workload Management,Recommendation,"CPT_HCPCS_Code_family, Date of Last Review, Facility, Service Date, Specialty, Use Case",Medium
