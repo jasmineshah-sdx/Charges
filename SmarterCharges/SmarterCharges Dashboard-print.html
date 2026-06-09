@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmarterCharges — Charge Capture Analytics (Print)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    html, body { background: #fff; }
+    body { font-size: 10px; }
+
+    /* Print container: full width, no sidebar grid */
+    .print-doc { --accent: #4A5159; }
+    .print-doc.app { display: block; }
+    .print-doc .content {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 28px 40px 40px;
+    }
+
+    .print-page-head {
+      display: flex; align-items: baseline; gap: 12px;
+      padding: 0 40px; max-width: var(--maxw); margin: 0 auto;
+      padding-top: 26px;
+    }
+    .print-page-head h1 { font-size: 24px; font-weight: 850; color: var(--ink); margin: 0; letter-spacing: -0.02em; }
+    .print-page-head .sub { font-size: 12px; color: var(--ink-3); font-weight: 550; }
+
+    .print-section + .print-section { break-before: page; }
+
+    /* Keep blocks intact across page breaks */
+    .panel, .kpi-card, .ranked, .chart, .stat-row, .row, .kpi-strip { break-inside: avoid; }
+    .section-h, .group-head { break-after: avoid; }
+    .group { break-inside: auto; }
+
+    @media screen {
+      body { background: var(--page-bg); padding: 24px 0; }
+      .print-section { background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.08); border-radius: 12px; margin: 0 auto 28px; max-width: calc(var(--maxw) + 80px); padding-bottom: 8px; }
+    }
+
+    @media print {
+      @page { size: landscape; margin: 0.5cm; }
+      html, body { background: #fff !important; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      *, *::before, *::after {
+        animation-delay: -99s !important; animation-duration: .001s !important;
+        animation-iteration-count: 1 !important; animation-fill-mode: both !important;
+        animation-play-state: running !important; transition-duration: 0s !important;
+      }
+    }
+  </style>
+</head>
+<body style="font-size: 10px">
+  <div id="root"></div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script src="data.js"></script>
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script type="text/babel" src="charts.jsx"></script>
+  <script type="text/babel" src="charts2.jsx"></script>
+  <script type="text/babel" src="cards.jsx"></script>
+  <script type="text/babel" src="ui2.jsx"></script>
+  <script type="text/babel" src="page-impact.jsx"></script>
+  <script type="text/babel" src="page-opportunity.jsx"></script>
+
+  <script type="text/babel">
+    function PrintDoc() {
+      return (
+        <div className="print-doc app" data-density="regular" data-show-drill={true}>
+          <div className="print-section">
+            <div className="content">
+              <ImpactPage />
+            </div>
+          </div>
+          <div className="print-section">
+            <div className="content">
+              <OpportunityPage />
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById("root")).render(<PrintDoc />);
+
+    /* Auto-print once fonts + render settle */
+    (function () {
+      function ready() {
+        const fonts = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+        fonts.then(() => setTimeout(() => window.print(), 600));
+      }
+      if (document.readyState === "complete") ready();
+      else window.addEventListener("load", ready);
+    })();
+  </script>
+</body>
+</html>
